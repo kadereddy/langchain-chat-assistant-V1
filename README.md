@@ -1,10 +1,10 @@
-# 💬 Assistant conversationnel LangChain
+# Assistant conversationnel LangChain
 
 Un assistant de chat construit avec **LangChain (LCEL)**, qui se souvient du contexte de la conversation, répond en streaming mot par mot, et fonctionne aussi bien **en ligne (Groq)** qu'**hors ligne (Ollama)**.
 
 Disponible en version **ligne de commande** et en version **interface web (Streamlit)**.
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
 - 🧠 **Mémoire de conversation** — le contexte des échanges précédents est conservé
 - ⚡ **Streaming mot par mot** — les réponses s'affichent progressivement, comme ChatGPT
@@ -14,7 +14,7 @@ Disponible en version **ligne de commande** et en version **interface web (Strea
 - 🔢 **Suivi des tokens consommés** — estimation via `tiktoken`, par message et pour la session entière
 - 🖥️ **Interface Streamlit** — page d'accueil de présentation, puis interface de chat avec sidebar de contrôle
 
-## 📁 Structure du projet
+## Structure du projet
 
 ```
 langchain-chat-assistant/
@@ -37,7 +37,7 @@ langchain-chat-assistant/
 └── conversations/               # historiques sauvegardés (non versionnés)
 ```
 
-## 🚀 Installation
+## Installation
 
 **1. Cloner le projet et se placer dedans**
 
@@ -83,7 +83,7 @@ Télécharge Ollama sur https://ollama.com/download, puis récupère un modèle 
 ollama pull llama3.2
 ```
 
-## ▶️ Lancer le projet
+## Lancer le projet
 
 **Version ligne de commande :**
 
@@ -97,7 +97,7 @@ python main.py
 streamlit run app.py
 ```
 
-## ⚙️ Configuration du mode en ligne / hors ligne
+## Configuration du mode en ligne / hors ligne
 
 La variable `FORCE_MODE` dans `.env` accepte trois valeurs :
 
@@ -107,7 +107,7 @@ La variable `FORCE_MODE` dans `.env` accepte trois valeurs :
 | `online`  | Force l'utilisation de Groq                                |
 | `offline` | Force l'utilisation d'Ollama en local                      |
 
-## 🛠️ Stack technique
+## Stack technique
 
 - [LangChain](https://python.langchain.com/) (LCEL)
 - [Groq](https://groq.com/) — inférence rapide en ligne
