@@ -1,0 +1,42 @@
+# --- Secrets / configuration locale ---
+
+.env
+.env.*
+!.env.example
+
+# --- Environnement virtuel Python ---
+
+venv/
+env/
+.venv/
+
+# --- Fichiers Python compilés ---
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Conversations sauvegardées ---
+
+conversations/*
+!conversations/.gitkeep
+
+# --- Streamlit ---
+
+.streamlit/secrets.toml
+
+# --- Fichiers système ---
+
+.DS_Store
+Thumbs.db
+~$*
+
+# --- IDE ---
+
+.vscode/
+.idea/
+
+# --- Logs ---
+
+*.log

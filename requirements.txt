@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+python-dotenv
+langchain-groq
+langchain-ollama
+streamlit
+tiktoken
