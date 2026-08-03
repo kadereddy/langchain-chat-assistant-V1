@@ -107,12 +107,6 @@ La variable `FORCE_MODE` dans `.env` accepte trois valeurs :
 | `online`  | Force l'utilisation de Groq                                |
 | `offline` | Force l'utilisation d'Ollama en local                      |
 
-## 🔒 Sécurité
-
-- Le fichier `.env` (contenant ta vraie clé API) est **exclu du dépôt Git** via `.gitignore` — ne le commit jamais.
-- Le dossier `conversations/` (historiques de chat personnels) est également ignoré par Git.
-- Utilise `.env.example` comme référence pour savoir quelles variables renseigner, sans jamais y mettre de vraies clés.
-
 ## 🛠️ Stack technique
 
 - [LangChain](https://python.langchain.com/) (LCEL)
